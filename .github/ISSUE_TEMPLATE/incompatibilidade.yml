@@ -1,0 +1,30 @@
+name: Incompatibilidade / Compatibility report
+description: O instalador não reconhece a sua pasta, a sua versão do jogo ou o seu ambiente (Windows, Flatpak, Vita físico…).
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Relatos de **sucesso** em ambientes ainda não testados também ajudam. **Não anexe arquivos do jogo nem o pacote de tradução.** / Success reports in untested environments help too. Do not attach game files or the package.
+  - type: dropdown
+    id: env
+    attributes:
+      label: Ambiente / Environment
+      options: [Linux + Vita3K, Windows + Vita3K, Vita3K Flatpak, Vita3K portátil / portable, PlayStation Vita físico / physical, Outro / Other]
+    validations: {required: true}
+  - type: input
+    id: versions
+    attributes: {label: "Versões (instalador, Python, Vita3K) / Versions", placeholder: "installer 1.0.0-rc.1, Python 3.12, Vita3K ..."}
+    validations: {required: true}
+  - type: dropdown
+    id: result
+    attributes:
+      label: Resultado / Result
+      options: [Funcionou / Worked, Falhou / Failed, Funcionou com ressalvas / Worked with caveats]
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes:
+      label: Detalhes / Details
+      description: "Mensagem de erro e o resultado de `dlptbr-installer status`. Mostre só os estados (original/traduzido/desconhecido), não os arquivos."
+    validations: {required: true}

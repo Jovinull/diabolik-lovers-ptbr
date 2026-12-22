@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Safety net: this repository never contains game data, dumps, saves or translation packages.
+*.cpk
+*.trp
+*.vcdiff
+*.xdelta
+*.bin
+*.self
+*.vpk
+*.pkg
+*.hca
+*.usm
+*.sav
+/pacote/
+/package/

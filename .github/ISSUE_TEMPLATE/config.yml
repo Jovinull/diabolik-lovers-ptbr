@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerabilidade de segurança / Security vulnerability
+    url: https://github.com/Jovinull/diabolik-lovers-ptbr/security/advisories/new
+    about: Relate em particular, não numa issue pública. / Report privately, not in a public issue.
+  - name: Titular de direitos / Rights holder
+    url: https://github.com/Jovinull/diabolik-lovers-ptbr/blob/main/DISCLAIMER.md
+    about: Veja o aviso legal e o canal de contato. / See the disclaimer and the contact channel.

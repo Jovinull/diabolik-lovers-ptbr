@@ -1,0 +1,32 @@
+name: Problema de tradução / Translation issue
+description: Para quando houver um pacote de tradução autorizado em uso. Relate um erro de sentido, tom ou formatação.
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Não cole trechos longos do roteiro, não anexe capturas do jogo, arquivos nem o pacote.** Descreva o lugar (rota, capítulo, cena) e o problema com suas palavras; no máximo uma frase curta para ilustrar. / Do not paste long script excerpts or attach screenshots, files or the package. Describe the place (route, chapter, scene) and the problem in your own words; at most one short phrase to illustrate.
+  - type: input
+    id: place
+    attributes: {label: "Onde (rota / capítulo / cena) / Where"}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Tipo / Kind
+      options: [Erro de sentido / Meaning error, Tom ou voz do personagem / Tone or voice, Gramática ou ortografia / Grammar or spelling, Texto cortado ou fora da caixa / Overflow, Código estranho na tela / Stray code, Outro / Other]
+    validations: {required: true}
+  - type: textarea
+    id: desc
+    attributes: {label: "Descrição / Description"}
+    validations: {required: true}
+  - type: textarea
+    id: suggestion
+    attributes: {label: "Sugestão de correção (opcional) / Suggested fix (optional)"}
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Confirmações
+      options:
+        - label: "Não colei o roteiro nem anexei material protegido. / I did not paste the script or attach protected material."
+          required: true

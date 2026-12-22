@@ -1,0 +1,16 @@
+name: Aviso de titular de direitos / Rights holder notice
+description: Para titulares de direitos (ou seus representantes) com um pedido sobre este projeto.
+labels: ["rights-holder"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este repositório não contém o jogo nem a tradução. Se preferir não usar uma issue pública, use o contato do perfil do mantenedor no GitHub. Pedidos legítimos serão atendidos com prioridade. / This repository contains neither the game nor the translation. If you prefer not to use a public issue, use the maintainer's GitHub profile contact. Legitimate requests will be handled promptly.
+  - type: input
+    id: who
+    attributes: {label: "Quem você representa / Whom you represent"}
+    validations: {required: true}
+  - type: textarea
+    id: request
+    attributes: {label: "Pedido e o que deve ser alterado ou removido / Request and what should change or be removed"}
+    validations: {required: true}

@@ -1,0 +1,44 @@
+name: Bug do instalador / Installer bug
+description: O instalador falhou, travou ou se comportou de forma inesperada.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Não anexe arquivos do jogo, dumps, saves, capturas do jogo ou o pacote de tradução.** Apague seu nome de usuário dos caminhos. / Do not attach game files, dumps, saves, game screenshots or the translation package. Remove your username from paths.
+  - type: input
+    id: version
+    attributes: {label: "Versão do instalador / Installer version", placeholder: "1.0.0-rc.1"}
+    validations: {required: true}
+  - type: dropdown
+    id: os
+    attributes:
+      label: Sistema operacional / OS
+      options: [Linux, Windows, macOS, Outro / Other]
+    validations: {required: true}
+  - type: input
+    id: python
+    attributes: {label: "Versão do Python / Python version", placeholder: "3.12"}
+    validations: {required: true}
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Como você usou / How you ran it
+      options: [Interface gráfica / GUI, Linha de comando / CLI, Demonstração (demo) / Demo]
+  - type: textarea
+    id: what
+    attributes: {label: "O que aconteceu e o que você esperava / What happened and what you expected"}
+    validations: {required: true}
+  - type: textarea
+    id: output
+    attributes:
+      label: "Saída do comando e código de saída / Command output and exit code"
+      description: "Rode `dlptbr-installer status ...` e cole a saída."
+      render: text
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Confirmações
+      options:
+        - label: "Não anexei material protegido (jogo, dumps, saves, pacote de tradução). / I did not attach protected material."
+          required: true

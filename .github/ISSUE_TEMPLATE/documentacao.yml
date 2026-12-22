@@ -1,0 +1,15 @@
+name: Documentação / Documentation
+description: Erro, link quebrado, passo confuso ou informação desatualizada.
+labels: ["documentation"]
+body:
+  - type: input
+    id: where
+    attributes: {label: "Arquivo ou página / File or page", placeholder: "docs/USO.pt-BR.md"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: "O que está errado ou confuso / What is wrong or unclear"}
+    validations: {required: true}
+  - type: textarea
+    id: fix
+    attributes: {label: "Sugestão / Suggestion"}
